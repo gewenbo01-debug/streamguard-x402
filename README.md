@@ -1,5 +1,7 @@
 # StreamGuard x402 · SSE, AI Token-Streaming & WebSocket Resilience Firewall
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-streamguard-x402-85ba1d1d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-streamguard-x402-85ba1d1d)
+
 Deterministic 10-rule SSE (`text/event-stream`), AI streaming token-drain, Nginx/Cloudflare proxy buffering, and WebSocket CSWSH auditor + SSRF-safe live stream probe + drop-in hardening synthesizer.
 
 ## Links
