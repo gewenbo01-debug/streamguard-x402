@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gewenbo01-debug/streamguard-x402",
+  "description": "SSE, AI streaming & WebSocket firewall, AbortController & Nginx buffering auditor via MCP & x402.",
+  "repository": {
+    "url": "https://github.com/gewenbo01-debug/streamguard-x402",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://streamguard.psyverse.fun/mcp"
+    }
+  ]
+}

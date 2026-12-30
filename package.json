@@ -1,0 +1,31 @@
+{
+  "name": "streamguard-x402",
+  "version": "1.0.0",
+  "description": "Zero-network SSE, AI token-streaming & WebSocket resilience firewall, live header buffering probe, AbortController/backpressure synthesizer, and Datadog/Ably ($99-$299/mo) TCO alternative via x402 ($0.002 Base USDC), Streamable HTTP MCP & CLI.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "streamguard-x402": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "sse",
+    "server-sent-events",
+    "websocket-security",
+    "ai-streaming",
+    "abortcontroller",
+    "backpressure",
+    "nginx-buffering",
+    "mcp",
+    "x402",
+    "base-usdc"
+  ],
+  "author": "GeWenbo (gewenbo.eth)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
