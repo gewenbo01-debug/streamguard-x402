@@ -313,6 +313,6 @@ ${STREAMGUARD_GUIDES.map((g) => `- ${g.title}: ${baseUrl}/guides/${g.slug}`).joi
 ## Payment & Bundle
 - PayTo: ${PAY_TO_ADDRESS} (Base USDC)
 - Sovereign Portal: ${PAYMENT_PORTAL}
-- All-115-Kit Bundle: ${HUB_URL}
+- All-119-Kit Bundle: ${HUB_URL}
 `;
 }
